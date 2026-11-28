@@ -23,9 +23,9 @@ import { fileURLToPath } from 'node:url';
 
 export const CONTENT_DIR = 'content';
 export const ASSETS_DIR = 'assets';
-export const CDN_PREFIX = 'https://raw.githubusercontent.com/LalbaAnthony/docs-all/main/';
+export const CDN_PREFIX = 'https://raw.githubusercontent.com/LalbaAnthony/personal-docs/main/';
 
-const CDN_REPO_PATTERN = /^https?:\/\/raw\.githubusercontent\.com\/LalbaAnthony\/docs-all\//i;
+const CDN_REPO_PATTERN = /^https?:\/\/raw\.githubusercontent\.com\/LalbaAnthony\/personal-docs\//i;
 const MEDIA_EXTENSIONS = /\.(png|jpe?g|gif|svg|webp|avif|bmp|ico|mp4|webm|mov|mp3|wav|ogg|pdf|zip)$/i;
 
 /** @typedef {{ level: 'error' | 'warning', file: string, line?: number, message: string }} Issue */

@@ -4,7 +4,7 @@
 - Each documentation folder should contain its own `assets` folder for storing images and other media files.
 - Each documentation folder should have an `index.md` file as the main entry point.
 - To edit a doc, modify the `.md` file and regenerate the `.pdf` file.
-- Assets should always be stored in the `assets` folder and linked using the https://raw.githubusercontent.com/ CDN URL, for example: `content/my-doc/assets/download-screenshot.png` becomes `https://raw.githubusercontent.com/LalbaAnthony/docs-all/main/content/my-doc/assets/download-screenshot.png`.
+- Assets should always be stored in the `assets` folder and linked using the https://raw.githubusercontent.com/ CDN URL, for example: `content/my-doc/assets/download-screenshot.png` becomes `https://raw.githubusercontent.com/LalbaAnthony/personal-docs/main/content/my-doc/assets/download-screenshot.png`.
 
 ## Checks
 

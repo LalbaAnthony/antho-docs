@@ -119,7 +119,7 @@ describe('checkReferences', () => {
     const wrong = [
       `${CDN_PREFIX}cat/doc/assets/shot.png`,
       `${CDN_PREFIX}content/cat/other/assets/shot.png`,
-      'https://raw.githubusercontent.com/LalbaAnthony/docs-all/dev/content/cat/doc/assets/shot.png',
+      'https://raw.githubusercontent.com/LalbaAnthony/personal-docs/dev/content/cat/doc/assets/shot.png',
     ];
     const issues = checkReferences(root, md, wrong.map((u) => `![s](${u})`).join('\n'));
     assert.equal(issues.length, 3);
