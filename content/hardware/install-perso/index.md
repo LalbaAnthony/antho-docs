@@ -1,0 +1,63 @@
+# Installation Checklist for both Windows and Linux
+
+- [ ] Update BIOS/UEFI
+- [ ] Go to BIOS to change the boot order
+- [ ] Install OS (on SSD/M.2) (in English + say "No" to all bloatware and customization options)
+- [ ] Go to BIOS to enable Secure Boot
+- [ ] Go to BIOS to modify RAM frequency, enable XMP profile and OC
+- [ ] Go to BIOS and enable `VT-x` if Intel, or `SVM` if AMD (for Virtualization: WSL, ...)
+- [ ] Install Wi-Fi card driver if needed
+- [ ] Install software as `Ryzen Master`, `GeForce Now`
+- [ ] Install drivers manually then with drivers cloud
+- [ ] Set keyboard to French
+- [ ] Install everything with [Ninite](https://ninite.com/)
+- [ ] Install Browser + Change default browser + Log in
+- [ ] Install DBeaver, Postman, ...
+- [ ] If Windows, activate OS (https://github.com/massgravel/microsoft-activation-scripts, ...)
+- [ ] Change time/date display format to French: `Wdw + I` -> `Time & Language` -> `Date & Time` -> `Change date and time format`
+- [ ] Enable SSH
+- [ ] Set SSH key with `ssh-keygen` and add it to your GitHub account and servers
+- [ ] Clone repos `personal-*`
+- [ ] Remove/keep mouse acceleration
+- [ ] Change automatic sleep time
+- [ ] Enable hibernation: Run `cmd` -> `powercfg /hibernate on`
+- [ ] Change settings in sysdm.cpl: `Wdw + R` -> `sysdm.cpl` -> Performance Options
+- [ ] Set password
+- [ ] Disable `Alt + Shift` to change language: `Wdw + I` -> `Time & Language` -> `Typing` -> `Advanced keyboard settings` -> `Input language hotkeys` (or with a script)
+- [ ] Enable Bitlocker if needed
+- [ ] Customize the Start menu (remove unnecessary tiles)
+- [ ] Go through the settings and customize everything (dark theme, lockscreen wallpaper, desktop wallpaper, etc)
+- [ ] If Windows, customize the taskbar
+  - [ ] Remove unnecessary icons
+  - [ ] Remove Cortana and the weather
+  - [ ] Go to `Personalization` > `Taskbar` > `When using multiple displays, show my taskbar apps on`: switch to `Taskbar where the window is open`
+- [ ] If Windows, debloat: run `& ([scriptblock]::Create((irm "https://win11debloat.raphi.re/")))` in PowerShell (from https://github.com/Raphire/Win11Debloat)
+- [ ] Install [https://git-scm.com/downloads/win](https://git-scm.com/downloads/win)
+- [ ] Install GitHub CLI: `winget install --id GitHub.cli`
+- [ ] Clone repos from antho workspace
+- [ ] Install Tailscale
+- [ ] Install [https://nodejs.org/en](https://nodejs.org/en)
+- [ ] Install Python
+  - [ ] If Windows, run the Python installer from [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/) and ensure `Add Python to PATH` is checked.
+  - [ ] If Linux run `sudo apt-get install python3 ; sudo apt-get install python-is-python3`
+- [ ] Install [Claude Code](https://code.claude.com/docs/en/quickstart)
+- [ ] Install Obsidian
+- [ ] If Linux, install `tmux`
+- [ ] Apply `personal-configs`
+- [ ] Install `personal-configs-*`
+- [ ] Install `personnal-csh`
+- [ ] Install `dandavison.delta`
+- [ ] If windows, set migration script shortcut in `shell:startup`
+- [ ] If windows, disable Caps Lock with [Windows Registry](https://github.com/LalbaAnthony/personal-configs/blob/main/configs/windows/registry-editor/capslock_disable.reg), then restart to apply
+- [ ] If Windows, go to Nvidia control panel and set in 3D settings: `Power management mode` and `High-performance texture filtering`
+- [ ] If Windows, download and run `HardwareInfo64` and check temperatures and other variables
+- [ ] Check that the correct resolution and refresh rate of the screen are used
+- [ ] If Windows, optimize the OS in advanced system settings: Params wdw -> `System` -> `About` -> `Advanced system settings` -> `Performance`
+- [ ] If Windows, change the programs that start at boot in Task Manager and in settings `Apps` -> `Startup`
+- [ ] If Windows, remove background programs: `Settings` -> `Privacy` -> `Background Apps` -> Disable all
+- [ ] If Windows, run `winget upgrade --all` in PowerShell
+- [ ] If Windows, run `winget upgrade --all` in PowerShell
+- [ ] If Windows, install `https://github.com/microsoft/PowerToys/releases/`
+- [ ] Install JetBrainsMonoNerdFont
+  - [ ] If Windows, `winget install DEVCOM.JetBrainsMonoNerdFont`, then start a new terminal session, `Ctrl + ,`, "Open JSON file", then set `"profiles": { "defaults": { "font": { "face": "JetBrainsMono Nerd Font" } }}`
+- [ ] Move saved files (photos, music, ...)
