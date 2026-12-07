@@ -44,11 +44,12 @@
 - [ ] Install Obsidian
 - [ ] If Linux, install `tmux`
 - [ ] Apply `personal-configs`
-- [ ] Install `personal-configs-*`
+- [ ] Install `personal-configs`
+- [ ] Install `personal-dotfiles`
 - [ ] Install `personnal-csh`
 - [ ] Install `dandavison.delta`
 - [ ] If windows, set migration script shortcut in `shell:startup`
-- [ ] If windows, disable Caps Lock with [Windows Registry](https://github.com/LalbaAnthony/personal-configs/blob/main/configs/windows/registry-editor/capslock_disable.reg), then restart to apply
+- [ ] If windows, disable Caps Lock with `capslock_disable.reg`, then restart to apply
 - [ ] If Windows, go to Nvidia control panel and set in 3D settings: `Power management mode` and `High-performance texture filtering`
 - [ ] If Windows, download and run `HardwareInfo64` and check temperatures and other variables
 - [ ] Check that the correct resolution and refresh rate of the screen are used
